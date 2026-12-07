@@ -26,11 +26,3 @@ art.addEventListener('pointermove', (event) => {
 art.addEventListener('pointerleave', resetTilt);
 art.addEventListener('pointercancel', resetTilt);
 motion.addEventListener('change', resetTilt);
-
-for (const select of document.querySelectorAll('select[data-target]')) {
-  const output = document.getElementById(select.dataset.target);
-  const update = () => { output.value = select.value; };
-  select.addEventListener('change', update);
-  window.addEventListener('pageshow', update);
-  update();
-}
