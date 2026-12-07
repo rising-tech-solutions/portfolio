@@ -18,8 +18,8 @@ a { color: inherit; text-underline-offset: .25em; }
 .masthead { display: flex; align-items: center; justify-content: space-between; gap: .75rem 2rem; min-height: 5.2rem; border-bottom: 1px solid var(--line); }
 .brand { display: inline-flex; align-items: center; gap: .65rem; font-weight: 750; text-decoration: none; }
 .brand-sub { color: var(--muted); font-weight: 500; }
-.brand-logo { display: block; width: 2.625rem; height: 2.625rem; border-radius: 50%; flex: none; }
-.about-logo { display: block; width: min(100%, 14rem); height: auto; border-radius: .65rem; }
+.mark { display: inline-block; width: 1.7rem; height: 1.7rem; border-radius: .4rem; background: linear-gradient(145deg, #d2c8ff, #8875ef); position: relative; flex: none; }
+.mark::after { content: ""; position: absolute; inset: .5rem .41rem; border-top: .15rem solid #211b43; border-right: .15rem solid #211b43; transform: skewY(-27deg); }
 nav { display: flex; flex-wrap: wrap; gap: .2rem clamp(.8rem, 3vw, 2.25rem); }
 nav a, .footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); text-decoration: none; }
 nav a:hover, .footer a:hover { color: var(--text); text-decoration: underline; }
