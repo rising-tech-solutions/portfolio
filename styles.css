@@ -85,3 +85,47 @@ p, li { color: var(--muted); }
 @media (prefers-reduced-motion: reduce) {
   .sculpture { transform: rotateX(29deg) rotateY(-25deg) rotateZ(-30deg); }
 }
+
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
+.project-card { overflow: hidden; border: 1px solid var(--line); border-radius: .72rem; background: var(--panel); }
+.project-copy { padding: clamp(1.1rem, 2.6vw, 1.65rem); }
+.project-copy p:last-child { margin-bottom: 0; }
+.project-art {
+  --tint: #c1b1ff;
+  --surface: #211a35;
+  display: grid;
+  place-items: center;
+  height: clamp(8.25rem, 21vw, 14rem);
+  overflow: hidden;
+  background: radial-gradient(ellipse, color-mix(in srgb, var(--tint) 22%, var(--surface)), var(--surface) 76%);
+}
+.project-preview {
+  width: 60%;
+  height: 62%;
+  padding: 6%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8%;
+  border: 1px solid #ffffff60;
+  border-radius: .65rem;
+  background: var(--surface);
+  transform: perspective(520px) rotateX(18deg) rotateY(-14deg) rotateZ(-5deg);
+  box-shadow: .6rem 1rem 1.6rem #0a0a1380;
+}
+.project-preview i { border-radius: .25rem; background: linear-gradient(145deg, var(--tint), color-mix(in srgb, var(--tint) 35%, var(--surface))); }
+.booking i:nth-child(2n) { opacity: .4; }
+.routing { --tint: #9ce3cc; --surface: #172f30; }
+.routing .project-preview { grid-template-rows: 1fr; align-items: center; }
+.routing i { aspect-ratio: 1; }
+.routing i:nth-child(n+4), .shop i:nth-child(n+4) { display: none; }
+.portal { --tint: #96c4ff; --surface: #192947; }
+.portal .project-preview { grid-template-columns: 1fr 1fr; }
+.portal i:nth-child(odd) { opacity: .5; }
+.shop { --tint: #f2bf9d; --surface: #392728; }
+.shop .project-preview { grid-template-rows: 1fr; }
+.mobile { --tint: #d0c0f8; --surface: #29253c; }
+.mobile .project-preview { width: 25%; height: 78%; padding: 3%; grid-template-columns: 1fr; }
+.mobile i:nth-child(odd) { opacity: .5; }
+@media (max-width: 43rem) {
+  .project-grid { grid-template-columns: 1fr; }
+}
